@@ -1,0 +1,25 @@
+{
+  "versi": 1,
+  "diperbarui": 1795710276,
+  "kecamatan": [
+    {
+      "id": "rajagaluh",
+      "nama": "Rajagaluh",
+      "gugus": [
+        {
+          "id": "gugus-1",
+          "nama": "Gugus 1"
+        },
+        {
+          "id": "gugus-2",
+          "nama": "Gugus 2"
+        },
+        {
+          "id": "gugus-3",
+          "nama": "Gugus 3"
+        }
+      ]
+    }
+  ],
+  "paket": []
+}

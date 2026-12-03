@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796187531,
+  "diperbarui": 1796278194,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -21,5 +21,18 @@
       ]
     }
   ],
-  "paket": []
+  "paket": [
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-3",
+      "kelas": "5",
+      "mapelKode": "IPAS",
+      "mapelNama": "IPAS (Ilmu Pengetahuan Alam dan Sosial)",
+      "jenis": "SAS SEMESTER 1 2026/2027 GUGUS 3",
+      "folder": "rajagaluh/gugus-3/kelas_5/ipas/sas-semester-1-2026-2027-gugus-3",
+      "pg": 30,
+      "esai": 10,
+      "diperbarui": 1796278194
+    }
+  ]
 }

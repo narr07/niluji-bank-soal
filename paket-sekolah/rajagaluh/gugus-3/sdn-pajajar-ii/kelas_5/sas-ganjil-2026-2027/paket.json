@@ -1,0 +1,257 @@
+{
+  "versi": 1,
+  "kecamatan": "rajagaluh",
+  "gugus": "gugus-3",
+  "sekolah": "SDN PAJAJAR II",
+  "kelas": "5",
+  "jenis": "SAS Ganjil 2026/2027",
+  "diperbarui": 1796399753,
+  "mapel": [
+    {
+      "kode": "PAI",
+      "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+      "folder": "soal/pai",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 0
+    },
+    {
+      "kode": "PPKn",
+      "nama": "Pendidikan Pancasila",
+      "folder": "soal/ppkn",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 0
+    },
+    {
+      "kode": "B.Indo",
+      "nama": "Bahasa Indonesia",
+      "folder": "soal/b-indo",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 5
+    },
+    {
+      "kode": "MTK",
+      "nama": "Matematika",
+      "folder": "soal/mtk",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 1
+    },
+    {
+      "kode": "IPAS",
+      "nama": "IPAS (Ilmu Pengetahuan Alam dan Sosial)",
+      "folder": "soal/ipas",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 5
+    },
+    {
+      "kode": "SBDP",
+      "nama": "Seni dan Budaya",
+      "folder": "soal/sbdp",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 0
+    },
+    {
+      "kode": "PJOK",
+      "nama": "PJOK",
+      "folder": "soal/pjok",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 4
+    },
+    {
+      "kode": "B.Ing",
+      "nama": "Bahasa Inggris",
+      "folder": "soal/b-ing",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 0
+    },
+    {
+      "kode": "B.Sunda",
+      "nama": "Bahasa Sunda",
+      "folder": "soal/b-sunda",
+      "pg": 30,
+      "esai": 10,
+      "gambar": 8
+    }
+  ],
+  "jumlahSiswa": 22,
+  "jadwal": [
+    {
+      "mapelKode": "PAI",
+      "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796601600,
+      "windowEnd": 1796630400,
+      "token": "VPHFVN",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "B.Indo",
+      "mapelNama": "Bahasa Indonesia",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796601600,
+      "windowEnd": 1796630400,
+      "token": "XHMCLS",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "PPKn",
+      "mapelNama": "Pendidikan Pancasila",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796688000,
+      "windowEnd": 1796716800,
+      "token": "RIQAHP",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "MTK",
+      "mapelNama": "Matematika",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796688000,
+      "windowEnd": 1796716800,
+      "token": "WPMHWD",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "PJOK",
+      "mapelNama": "PJOK",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796774400,
+      "windowEnd": 1796803200,
+      "token": "ZAQUMP",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "B.Sunda",
+      "mapelNama": "Bahasa Sunda",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796774400,
+      "windowEnd": 1796803200,
+      "token": "HZAMCC",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "IPAS",
+      "mapelNama": "IPAS (Ilmu Pengetahuan Alam dan Sosial)",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796860800,
+      "windowEnd": 1796889600,
+      "token": "ISIYHU",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "SBDP",
+      "mapelNama": "Seni dan Budaya",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796860800,
+      "windowEnd": 1796889600,
+      "token": "ZNNWZE",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    },
+    {
+      "mapelKode": "B.Ing",
+      "mapelNama": "Bahasa Inggris",
+      "title": "SAS Ganjil 2026/2027",
+      "duration": 90,
+      "scheduledAt": 1796947200,
+      "windowEnd": 1796976000,
+      "token": "NUXQNO",
+      "randomizePg": true,
+      "randomizeEssay": true,
+      "randomizeOptions": true,
+      "requirePin": false,
+      "pgWeight": 70.0,
+      "nilaiEsai": {
+        "min": 0.0,
+        "max": 3.0,
+        "awal": 2.0
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796570026,
+  "diperbarui": 1796570035,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -261,6 +261,18 @@
       "pg": 35,
       "esai": 5,
       "diperbarui": 1796570026
+    },
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-2",
+      "kelas": "6",
+      "mapelKode": "B.Sunda",
+      "mapelNama": "Bahasa Sunda",
+      "jenis": "SAS Ganjil 2026/2027",
+      "folder": "rajagaluh/gugus-2/kelas_6/b-sunda/sas-ganjil-2026-2027",
+      "pg": 35,
+      "esai": 5,
+      "diperbarui": 1796570035
     },
     {
       "kecamatan": "rajagaluh",

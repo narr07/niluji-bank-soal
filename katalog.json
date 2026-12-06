@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796569936,
+  "diperbarui": 1796569948,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -237,6 +237,18 @@
       "pg": 35,
       "esai": 5,
       "diperbarui": 1796569891
+    },
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-2",
+      "kelas": "6",
+      "mapelKode": "PAI",
+      "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+      "jenis": "SAS Ganjil 2026/2027",
+      "folder": "rajagaluh/gugus-2/kelas_6/pai/sas-ganjil-2026-2027",
+      "pg": 35,
+      "esai": 5,
+      "diperbarui": 1796569948
     },
     {
       "kecamatan": "rajagaluh",

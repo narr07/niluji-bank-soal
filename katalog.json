@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796569880,
+  "diperbarui": 1796569891,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -189,6 +189,18 @@
       "pg": 35,
       "esai": 5,
       "diperbarui": 1796569851
+    },
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-2",
+      "kelas": "5",
+      "mapelKode": "SBDP",
+      "mapelNama": "Seni dan Budaya",
+      "jenis": "SAS Ganjil 2026/2027",
+      "folder": "rajagaluh/gugus-2/kelas_5/sbdp/sas-ganjil-2026-2027",
+      "pg": 35,
+      "esai": 5,
+      "diperbarui": 1796569891
     },
     {
       "kecamatan": "rajagaluh",

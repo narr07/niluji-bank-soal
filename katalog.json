@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796569842,
+  "diperbarui": 1796569851,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -141,6 +141,18 @@
       "pg": 35,
       "esai": 5,
       "diperbarui": 1796569842
+    },
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-2",
+      "kelas": "5",
+      "mapelKode": "PPKn",
+      "mapelNama": "Pendidikan Pancasila",
+      "jenis": "SAS Ganjil 2026/2027",
+      "folder": "rajagaluh/gugus-2/kelas_5/ppkn/sas-ganjil-2026-2027",
+      "pg": 35,
+      "esai": 5,
+      "diperbarui": 1796569851
     },
     {
       "kecamatan": "rajagaluh",

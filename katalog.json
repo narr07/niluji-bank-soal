@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796569744,
+  "diperbarui": 1796569756,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -22,6 +22,18 @@
     }
   ],
   "paket": [
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-2",
+      "kelas": "4",
+      "mapelKode": "B.Indo",
+      "mapelNama": "Bahasa Indonesia",
+      "jenis": "SAS Ganjil 2026/2027",
+      "folder": "rajagaluh/gugus-2/kelas_4/b-indo/sas-ganjil-2026-2027",
+      "pg": 35,
+      "esai": 5,
+      "diperbarui": 1796569756
+    },
     {
       "kecamatan": "rajagaluh",
       "gugus": "gugus-2",

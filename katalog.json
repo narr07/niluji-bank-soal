@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": 1796569995,
+  "diperbarui": 1796570018,
   "kecamatan": [
     {
       "id": "rajagaluh",
@@ -285,6 +285,18 @@
       "pg": 35,
       "esai": 5,
       "diperbarui": 1796569948
+    },
+    {
+      "kecamatan": "rajagaluh",
+      "gugus": "gugus-2",
+      "kelas": "6",
+      "mapelKode": "PJOK",
+      "mapelNama": "PJOK",
+      "jenis": "SAS Ganjil 2026/2027",
+      "folder": "rajagaluh/gugus-2/kelas_6/pjok/sas-ganjil-2026-2027",
+      "pg": 35,
+      "esai": 5,
+      "diperbarui": 1796570018
     },
     {
       "kecamatan": "rajagaluh",

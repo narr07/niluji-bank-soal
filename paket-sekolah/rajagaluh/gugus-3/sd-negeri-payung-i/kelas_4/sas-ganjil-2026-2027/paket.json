@@ -5,7 +5,7 @@
   "sekolah": "SD NEGERI PAYUNG I",
   "kelas": "4",
   "jenis": "SAS Ganjil 2026/2027",
-  "diperbarui": 1796399753,
+  "diperbarui": 1796645575,
   "mapel": [
     {
       "kode": "PAI",
@@ -19,9 +19,9 @@
       "kode": "PPKn",
       "nama": "Pendidikan Pancasila",
       "folder": "soal/ppkn",
-      "pg": 35,
-      "esai": 5,
-      "gambar": 0
+      "pg": 30,
+      "esai": 10,
+      "gambar": 3
     },
     {
       "kode": "B.Indo",
